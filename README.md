@@ -5,87 +5,87 @@ SQL analysis project on Zepto inventory dataset using MySQL
 
 This project analyzes the Zepto Inventory dataset using MySQL. The goal is to perform data cleaning, exploratory data analysis, and business analysis to generate meaningful insights about products, pricing, discounts, inventory, and revenue potential.
 
----
 
-## 📂 Dataset Information
+## 🔍 Problem
 
-The dataset contains product-level inventory information including:
+Retail and quick-commerce companies manage thousands of products across multiple categories. Without proper analysis, it becomes difficult to:
 
-- SKU ID
-- Product Name
-- Category
-- MRP
-- Discount Percentage
-- Discounted Selling Price
-- Available Quantity
-- Product Weight
-- Stock Status
+- Identify the most expensive and most discounted products.
+- Track inventory value across categories.
+- Monitor out-of-stock products.
+- Understand revenue potential from available inventory.
+- Compare pricing and discounts across different product categories.
+
+This can lead to inefficient inventory management, pricing decisions, and reduced business profitability.
 
 ---
 
-## 🛠 Tools Used
+## 🛠 Solution
+
+Using SQL, I analyzed the Zepto inventory dataset to generate business insights by:
+
+- Calculating total inventory value by category.
+- Identifying the highest and lowest priced products.
+- Finding products with the highest savings.
+- Ranking products within each category.
+- Measuring category-wise revenue potential.
+- Analyzing out-of-stock products and their percentage.
+- Comparing product discounts with category averages.
+- Creating business summaries using SQL queries.
+
+The project demonstrates practical business analysis using SQL.
+
+---
+
+## ⚙️ SQL Concepts Used
+
+- DDL & DML
+- Aggregate Functions
+- GROUP BY & HAVING
+- ORDER BY
+- CASE WHEN
+- Subqueries
+- Correlated Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- DENSE_RANK()
+- ROW_NUMBER()
+- NTILE()
+- Running Total
+- Data Cleaning
+
+---
+
+## 📊 Business Insights
+
+- Identified the top 10 most expensive products.
+- Found the top 10 cheapest products based on selling price.
+- Calculated average MRP and discount by category.
+- Measured inventory value and revenue potential.
+- Ranked products within each category.
+- Identified duplicate products and out-of-stock items.
+- Compared discounts against category averages.
+- Built a final business summary for management reporting.
+
+---
+
+## ⚙️ Tools Used
 
 - MySQL
 - SQL
 
 ---
 
-## 📚 SQL Concepts Covered
+## 📈 Results
 
-- DDL Commands
-- DML Commands
-- Aggregate Functions
-- GROUP BY
-- HAVING
-- ORDER BY
-- CASE Statements
-- Subqueries
-- Correlated Subqueries
-- Common Table Expressions (CTEs)
-- Window Functions
-- Ranking Functions
-- NTILE()
-- Running Totals
-- Data Cleaning
-- Business Analysis
+- Identified high-value product categories.
+- Estimated category-wise revenue potential.
+- Highlighted products with the highest customer savings.
+- Detected stock availability issues across categories.
+- Generated actionable insights for inventory and pricing decisions.
 
 ---
 
-## 📊 Business Questions Solved
+## 🚀 Conclusion
 
-This project answers 30+ business questions, including:
-
-- Total number of products
-- Unique product categories
-- Top 10 expensive products
-- Top 10 cheapest products
-- Average MRP by category
-- Highest average discount category
-- Products with above-average discounts
-- Inventory value by category
-- Product savings analysis
-- Top 5 products with highest savings
-- Product ranking within each category
-- Second most expensive product by category
-- Top 3 products in each category
-- Out-of-stock product analysis
-- Revenue potential by category
-- Running total of selling prices
-- Price segmentation using NTILE()
-- Duplicate product identification
-- Final business summary
-
----
-
-## 📈 Key Insights
-
-- Identified categories with the highest discounts.
-- Calculated inventory and revenue potential.
-- Ranked products using SQL Window Functions.
-- Analyzed stock availability across categories.
-- Generated business-ready insights using SQL.
-
-
-
----
-⭐ If you found this project useful, consider giving it a star!
+This project demonstrates how SQL can be used to clean, explore, and analyze retail inventory data. 
